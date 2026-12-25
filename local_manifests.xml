@@ -1,30 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <remote name="nav"
-            fetch="https://github.com/navfish/" />
 
-    <remote name="nx"
-            fetch="https://github.com/nathanzerogarage" />
-
-    <remote name="nc-x"
-            fetch="https://codeberg.org/nathannxx" />
-
-    <remote name="halcyon"
-            fetch="https://github.com/halcyonproject" />
+    <remote name="lineage"
+	    fetch="https://github.com/LineageOS" />
+    <remote name="puh"
+	    fetch="https://github.com/puuuuh" />
+    <remote name="YaAlex3"
+	    fetch="https://github.com/YaAlex3" />
 
     <!-- Repos -->
-    <project path="device/xiaomi/tanzanite-kernel" name="android_device_xiaomi_tanzanite-kernel" remote="nx" revision="vanilla" />
-    <project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="nav" revision="seventeen" />
+    <project path="device/xiaomi/tanzanite-kernels" name="device_xiaomi_tanzanite-kernels" remote="YaAlex3" revision="lineage-24.0" />
+    <project path="device/xiaomi/tanzanite" name="device_xiaomi_tanzanite" remote="puh" revision="lineage-24.0" />
 
     <!-- Vendor -->
-    <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="nx" revision="17" />
-    <project path="vendor/xiaomi/tanzanite" name="proprietary_vendor_xiaomi_tanzanite" remote="nc-x" revision="seventeen" />
+    <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="lineage" revision="lineage-24.0" />
+    <project path="vendor/xiaomi/tanzanite" name="vendor_xiaomi_tanzanite" remote="puh" revision="lineage-24.0" />
 
     <!-- Hardware -->
-    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="nx" revision="17" />
-    <project path="hardware/mediatek" name="hardware_mediatek" remote="nav" revision="17.0" />
-
-
-
+    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="lineage" revision="lineage-24.0" />
+    <project path="hardware/mediatek" name="android_hardware_mediatek" remote="lineage" revision="lineage-24.0" />
 
 </manifest>
