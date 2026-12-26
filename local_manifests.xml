@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <remote name="nav"
-            fetch="https://github.com/navfish/" />
+            fetch="https://github.com/Nav-backrooms/" />
 
     <remote name="nx"
             fetch="https://github.com/nathanzerogarage" />
@@ -27,10 +27,5 @@
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="hardware_xiaomi" remote="halcyon" revision="16.2" />
     <project path="hardware/mediatek" name="hardware_mediatek" remote="halcyon" revision="16.2" />
-
-    <!-- WPA3 fix -->
-    <remove-project path="external/wpa_supplicant_8" />
-    <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="nx" revision="16.2" />
-    
 
 </manifest>
