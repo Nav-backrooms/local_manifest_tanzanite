@@ -8,7 +8,7 @@
     <remote name="YaAlex3"
 	    fetch="https://github.com/YaAlex3" />
     <remote name="nav"
-	    fetch="hhttps://github.com/Nav-backrooms/" />
+	    fetch="https://github.com/Nav-backrooms/" />
 
     <!-- Repos -->
     <project path="device/xiaomi/tanzanite-kernels" name="device_xiaomi_tanzanite-kernels" remote="YaAlex3" revision="lineage-24.0" />
