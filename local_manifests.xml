@@ -7,10 +7,12 @@
 	    fetch="https://github.com/puuuuh" />
     <remote name="YaAlex3"
 	    fetch="https://github.com/YaAlex3" />
+    <remote name="nav"
+	    fetch="hhttps://github.com/Nav-backrooms/" />
 
     <!-- Repos -->
     <project path="device/xiaomi/tanzanite-kernels" name="device_xiaomi_tanzanite-kernels" remote="YaAlex3" revision="lineage-24.0" />
-    <project path="device/xiaomi/tanzanite" name="device_xiaomi_tanzanite" remote="puh" revision="lineage-24.0" />
+    <project path="device/xiaomi/tanzanite" name="device_xiaomi_tanzanite" remote="nav" revision="lineage-24.0" />
 
     <!-- Vendor -->
     <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="lineage" revision="lineage-24.0" />
